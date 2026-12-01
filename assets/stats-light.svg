@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="409" viewBox="0 0 840 409" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Contributions in the last year, 3D view">
 <rect x="0.5" y="0.5" width="839" height="408" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24" y="38" font-size="16" font-weight="700" fill="#1f2328">Contributions</text>
-<text x="816" y="38" font-size="13" text-anchor="end" fill="#656d76">Nov 2025 – Nov 2026 · 1,492 contributions</text>
+<text x="816" y="38" font-size="13" text-anchor="end" fill="#656d76">Nov 2025 – Dec 2026 · 1,508 contributions</text>
 <polygon points="89.4,109.4 100.6,112.4 100.6,163.0 89.4,160.0" fill="#32994d"/>
 <polygon points="106.2,106.4 100.6,112.4 100.6,163.0 106.2,157.0" fill="#26763b"/>
 <g><polygon points="95.0,103.3 106.2,106.4 100.6,112.4 89.4,109.4" fill="#40c463"/><title>13 contributions on 2025-11-30</title></g>
@@ -601,5 +601,10 @@
 <g><polygon points="725.5,367.5 736.7,370.5 731.1,376.5 719.9,373.5" fill="#ebedf0"/><title>0 contributions on 2026-11-27</title></g>
 <g><polygon points="719.0,374.5 730.2,377.5 724.6,383.5 713.4,380.5" fill="#ebedf0"/><title>0 contributions on 2026-11-28</title></g>
 <g><polygon points="771.0,336.0 782.2,339.0 776.6,345.0 765.4,342.0" fill="#ebedf0"/><title>0 contributions on 2026-11-29</title></g>
-<g><polygon points="764.5,343.0 775.7,346.0 770.1,352.0 758.9,349.0" fill="#ebedf0"/><title>0 contributions on 2026-11-30</title></g>
+<polygon points="758.9,310.3 770.1,313.3 770.1,352.0 758.9,349.0" fill="#79b683"/>
+<polygon points="775.7,307.2 770.1,313.3 770.1,352.0 775.7,346.0" fill="#5d8c65"/>
+<g><polygon points="764.5,304.2 775.7,307.2 770.1,313.3 758.9,310.3" fill="#9be9a8"/><title>7 contributions on 2026-11-30</title></g>
+<polygon points="752.4,312.9 763.6,315.9 763.6,359.0 752.4,356.0" fill="#79b683"/>
+<polygon points="769.2,309.9 763.6,315.9 763.6,359.0 769.2,353.0" fill="#5d8c65"/>
+<g><polygon points="758.0,306.8 769.2,309.9 763.6,315.9 752.4,312.9" fill="#9be9a8"/><title>9 contributions on 2026-12-01</title></g>
 </svg>
