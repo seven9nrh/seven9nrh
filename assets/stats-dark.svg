@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="409" viewBox="0 0 840 409" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Contributions in the last year, 3D view">
 <rect x="0.5" y="0.5" width="839" height="408" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="38" font-size="16" font-weight="700" fill="#e6edf3">Contributions</text>
-<text x="816" y="38" font-size="13" text-anchor="end" fill="#8b949e">Nov 2025 – Dec 2026 · 1,515 contributions</text>
+<text x="816" y="38" font-size="13" text-anchor="end" fill="#8b949e">Nov 2025 – Dec 2026 · 1,532 contributions</text>
 <polygon points="89.4,109.4 100.6,112.4 100.6,163.0 89.4,160.0" fill="#005527"/>
 <polygon points="106.2,106.4 100.6,112.4 100.6,163.0 106.2,157.0" fill="#00411e"/>
 <g><polygon points="95.0,103.3 106.2,106.4 100.6,112.4 89.4,109.4" fill="#006d32"/><title>13 contributions on 2025-11-30</title></g>
@@ -607,5 +607,10 @@
 <polygon points="752.4,300.5 763.6,303.5 763.6,359.0 752.4,356.0" fill="#005527"/>
 <polygon points="769.2,297.5 763.6,303.5 763.6,359.0 769.2,353.0" fill="#00411e"/>
 <g><polygon points="758.0,294.5 769.2,297.5 763.6,303.5 752.4,300.5" fill="#006d32"/><title>16 contributions on 2026-12-01</title></g>
-<g><polygon points="751.5,357.0 762.7,360.0 757.1,366.0 745.9,363.0" fill="#21262d"/><title>0 contributions on 2026-12-02</title></g>
+<polygon points="745.9,310.7 757.1,313.7 757.1,366.0 745.9,363.0" fill="#005527"/>
+<polygon points="762.7,307.7 757.1,313.7 757.1,366.0 762.7,360.0" fill="#00411e"/>
+<g><polygon points="751.5,304.7 762.7,307.7 757.1,313.7 745.9,310.7" fill="#006d32"/><title>14 contributions on 2026-12-02</title></g>
+<polygon points="739.4,342.6 750.6,345.6 750.6,373.0 739.4,370.0" fill="#0b3520"/>
+<polygon points="756.2,339.6 750.6,345.6 750.6,373.0 756.2,367.0" fill="#082919"/>
+<g><polygon points="745.0,336.5 756.2,339.6 750.6,345.6 739.4,342.6" fill="#0e4429"/><title>3 contributions on 2026-12-03</title></g>
 </svg>
